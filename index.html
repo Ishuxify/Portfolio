@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js" defer></script>
+<script src="https://files.bpcontent.cloud/2025/08/07/08/20250807080459-XD4Y442K.js" defer></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Ishu, ISO Certified Full Stack Android App Developer and Psychology Student specializing in user-centric mobile applications with Firebase, Core Java, and UI/UX design.">
+    <meta name="keywords" content="Android Developer, UI/UX Designer, Firebase, Core Java, Android Studio, Mobile App Development, Psychology, Figma, Retrofit">
+    <meta name="author" content="Ishu">
+    <title>Ishu - Android App Developer | UI/UX Designer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+</head>
+<body class="bg-gray-900 text-white scroll-smooth">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-card" role="navigation" aria-label="Main navigation">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+                Ishu
+            </div>
+            <div class="hidden md:flex space-x-8" id="nav-links">
+                <a href="#home" class="hover:text-blue-400 transition-colors" aria-label="Home section">Home</a>
+                <a href="#about" class="hover:text-blue-400 transition-colors" aria-label="About section">About</a>
+                <a href="#skills" class="hover:text-blue-400 transition-colors" aria-label="Skills section">Skills</a>
+                <a href="#education" class="hover:text-blue-400 transition-colors" aria-label="Education section">Education</a>
+                <a href="#projects" class="hover:text-blue-400 transition-colors" aria-label="Projects section">Projects</a>
+                <a href="#achievements" class="hover:text-blue-400 transition-colors" aria-label="Achievements section">Achievements</a>
+                <a href="#contact" class="hover:text-blue-400 transition-colors" aria-label="Contact section">Contact</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-white" aria-label="Toggle mobile menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 px-6 py-4 space-y-4">
+            <a href="#home" class="block hover:text-blue-400" aria-label="Home section">Home</a>
+            <a href="#about" class="block hover:text-blue-400" aria-label="About section">About</a>
+            <a href="#skills" class="block hover:text-blue-400" aria-label="Skills section">Skills</a>
+            <a href="#education" class="block hover:text-blue-400" aria-label="Education section">Education</a>
+            <a href="#projects" class="block hover:text-blue-400" aria-label="Projects section">Projects</a>
+            <a href="#achievements" class="block hover:text-blue-400" aria-label="Achievements section">Achievements</a>
+            <a href="#contact" class="block hover:text-blue-400" aria-label="Contact section">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+   <section id="home" class="min-h-screen gradient-bg flex flex-col md:flex-row items-center justify-center" aria-label="Hero section">
+    <div class="container mx-auto px-6 text-center">
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 opacity-0" id="hero-title">
+            Hi, I'm <span class="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">Ishu</span>
+        </h1>
+        <p class="text-xl md:text-2xl mb-8 text-gray-300 opacity-0" id="hero-tagline">
+            Bridging Psychology & Technology | Full-Stack Android App Developer | UI/UX Designer
+        </p>
+        <p class="text-lg mb-8 text-gray-400 max-w-2xl mx-auto opacity-0" id="hero-description">
+            ISO Certified Full-Stack Android Developer | Crafting User-Centric Mobile Experiences with Core Java, Firebase & Psychology-Driven UI/UX Design | AI & Chatbot Enthusiasts.
+        </p>
+        <button class="bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-full text-lg font-semibold transition-all pulse-button opacity-0" id="hero-button" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+            Contact Me
+        </button>
+    </div>
+
+    <!-- Profile Image Section -->
+  <div class="mt-8 md:mt-0 md:w-1/2 flex justify-center relative order-first md:order-last">
+    <div class="profile-img-container" id="hero-image">
+        <img
+            src="Assests/profile01.png"
+            alt="Ishu's Profile Picture"
+            class="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover profile-img-placeholder"
+            id="coin-image"
+        />
+    </div>
+    <div class="shadow-container"></div>
+</div>
+</section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-800" aria-label="About section">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 opacity-0 section-heading">About Me</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="opacity-0 section-content">
+                    <p class="text-lg text-gray-300 mb-6">
+                     I'm Ishu, an ISO Certified Full-Stack Android App Developer and a Psychology graduate from IGNOU. I specialize in building intuitive and scalable mobile applications using Core Java, Firebase, and UI/UX tools like Figma and Adobe XD. My background in psychology gives me a unique edge in understanding user behavior and designing meaningful user experiences. I'm passionate about exploring the intersection of technology and human behavior, and continuously learning to build smarter, more human-centered digital solutions.                    </p>
+    
+                    <p class="text-lg text-gray-300 mb-6">
+                    I’m a self-motivated learner with a strong curiosity for both technology and human behavior. My ability to adapt quickly, combined with a problem-solving mindset and effective communication skills, helps me navigate challenges with confidence. I'm passionate about continuous learning and strive to bring empathy, creativity, and clarity into everything I create — ensuring it's meaningful and user-focused.                    </p>
+                    <h3 class="text-xl font-semibold mb-4 text-blue-400">Hobbies</h3>
+                    <ul class="list-disc list-inside text-gray-300 mb-8">
+                        <li>Exploring Generative AI and building practical solutions.</li>
+                        <li>Reading psychology literatureto understand human behaviour.</li>
+                        <li>Exploring the connection between psychology and user experience.</li>
+                        <li>Solving puzzles to enhance problem-solving skills.</li>
+
+                    </ul>
+                    <a href="Assests/ISHU Resume.pdf" download class="bg-purple-600 hover:bg-purple-700 px-6 py-3 rounded-full text-lg font-semibold transition-all pulse-button inline-block">
+                        Download CV
+                    </a>
+                </div>
+                <!-- about right section.. -->
+              <div class="grid grid-cols-2 gap-8">
+    <div class="glass-card p-6 rounded-lg text-center opacity-0 section-content flex flex-col justify-center items-center">
+        <div class="bg-gradient-to-r from-purple-400 to-indigo-500 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+        </div>
+        <h3 class="text-3xl font-bold text-purple-400 mb-1">5+</h3>
+        <p class="text-gray-300">Completed Certifications</p>
+    </div>
+
+    <div class="glass-card p-6 rounded-lg text-center opacity-0 section-content flex flex-col justify-center items-center">
+        <div class="bg-gradient-to-r from-green-400 to-teal-500 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+        </div>
+        <h3 class="text-3xl font-bold text-green-400 mb-1">3</h3>
+        <p class="text-gray-300">Android Apps Developed</p>
+    </div>
+
+    <div class="glass-card p-6 rounded-lg text-center opacity-0 section-content flex flex-col justify-center items-center">
+        <div class="bg-gradient-to-r from-blue-400 to-cyan-500 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+        </div>
+        <h3 class="text-3xl font-bold text-blue-400 mb-1">2</h3>
+        <p class="text-gray-300">Web Projects</p>
+    </div>
+
+    <div class="glass-card p-6 rounded-lg text-center opacity-0 section-content flex flex-col justify-center items-center">
+        <div class="bg-gradient-to-r from-yellow-400 to-orange-500 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1v-3.25m-7-2.67l-2 1m-2.25-1h16.5a2.25 2.25 0 002.25-2.25v-8.25a2.25 2.25 0 00-2.25-2.25H2.25a2.25 2.25 0 00-2.25 2.25v8.25a2.25 2.25 0 002.25 2.25z"></path></svg>
+        </div>
+        <h3 class="text-3xl font-bold text-yellow-400 mb-1">8+</h3>
+        <p class="text-gray-300">UI/UX Designs</p>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-900" aria-label="Skills section">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 opacity-0 section-heading">Skills & Expertise</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="opacity-0 section-content">
+                    <h3 class="text-2xl font-semibold mb-8 text-blue-400">Technical Skills</h3>
+                    <div class="space-y-6">
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-lg">Core Java</span>
+                                <span class="text-blue-400">85%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-3">
+                                <div class="bg-gradient-to-r from-blue-400 to-blue-600 h-3 rounded-full progress-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-lg">Firebase</span>
+                                <span class="text-purple-400">80%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-3">
+                                <div class="bg-gradient-to-r from-purple-400 to-purple-600 h-3 rounded-full progress-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-lg">UI/UX Design</span>
+                                <span class="text-green-400">75%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-3">
+                                <div class="bg-gradient-to-r from-green-400 to-green-600 h-3 rounded-full progress-bar" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-lg">SQL</span>
+                                <span class="text-yellow-400">70%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-3">
+                                <div class="bg-gradient-to-r from-yellow-400 to-yellow-600 h-3 rounded-full progress-bar" data-width="70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-lg">C/C++</span>
+                                <span class="text-orange-400">65%</span>
+                            </div>
+                            <div class="bg-gray-700 rounded-full h-3">
+                                <div class="bg-gradient-to-r from-orange-400 to-orange-600 h-3 rounded-full progress-bar" data-width="65%"></div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300">Additional: Android Studio, Git, Retrofit, SQLite, Room, Figma, Adobe XD, Lottie, MediaPipe, XML, JSON, HTML, CSS, JavaScript</p>
+                    </div>
+                </div>
+                <div class="opacity-0 section-content">
+                    <h3 class="text-2xl font-semibold mb-8 text-purple-400">Professional & Soft Skills</h3>
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="glass-card p-4 rounded-lg text-center">Project Management</div>
+                        <div class="glass-card p-4 rounded-lg text-center">Behavioral Analysis</div>
+                        <div class="glass-card p-4 rounded-lg text-center">Communication</div>
+                        <div class="glass-card p-4 rounded-lg text-center">Problem-Solving</div>
+                        <div class="glass-card p-4 rounded-lg text-center">Negotiation</div>
+                        <div class="glass-card p-4 rounded-lg text-center">Team Coordination</div>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-green-400">Languages</h3>
+                    <div class="space-y-2">
+                        <p class="text-gray-300"><span class="font-semibold">Hindi:</span> Native</p>
+                        <p class="text-gray-300"><span class="font-semibold">English:</span> Fluent</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-gray-800" aria-label="Education section">
+    <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-16 opacity-0 section-heading">Education</h2>
+        <div class="max-w-4xl mx-auto space-y-8">
+            <div class="glass-card p-8 rounded-lg opacity-0 section-content">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                    <h3 class="text-2xl font-semibold text-green-400 mb-2 md:mb-0">Full-Stack Android App Development</h3>
+                    <span class="text-gray-400 font-medium">2024 - 2025</span>
+                </div>
+                <p class="text-lg text-gray-300 mb-2">ISO Certified Course, New Delhi</p>
+                <p class="text-gray-400">Completed a one-year intensive certification focusing on full-stack Android development. Gained extensive hands-on experience in **Java programming**, **UI/UX design**, **database management (SQL queries)**, and building complete, scalable applications. This course provided a strong foundation in both front-end and back-end development for modern Android apps.</p>
+            </div>
+            <div class="glass-card p-8 rounded-lg opacity-0 section-content">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                    <h3 class="text-2xl font-semibold text-blue-400 mb-2 md:mb-0">Bachelor of Arts in Psychology</h3>
+                    <span class="text-gray-400 font-medium">2022 - 2025</span>
+                </div>
+                <p class="text-lg text-gray-300 mb-2">Indira Gandhi National Open University (IGNOU), New Delhi</p>
+                <p class="text-gray-400">Final-year Psychology student specializing in behavioral sciences, with a deep interest in understanding human cognition, emotion, and interaction. Actively exploring how psychological insights can inform user-centered design, and continuously learning through research, observation, and real-world applications.</p>
+            </div>
+            <div class="glass-card p-8 rounded-lg opacity-0 section-content">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                    <h3 class="text-2xl font-semibold text-purple-400 mb-2 md:mb-0">12th Grade - PCMB</h3>
+                    <span class="text-gray-400 font-medium">2022</span>
+                </div>
+                <p class="text-lg text-gray-300 mb-2">Central Board of Secondary Education (CBSE)</p>
+                <p class="text-gray-400">Scored 84% overall, with 96% in Physical Education and 95% in Chemistry, building analytical skills for app development.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Projects Section -->
+ <section id="projects" class="py-20 bg-gray-900" aria-label="Projects section">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 opacity-0 section-heading">Featured Projects</h2>
+            <div class="projects-container" id="projects-grid">
+                <div class="project-card glass-card p-6 rounded-lg opacity-0 section-content">
+                    <img src="Assests/Mangaverse.png" alt="MangaVerse App Screenshot" class="project-img w-full h-40 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold text-blue-400 mb-2">MangaVerse</h3>
+                    <p class="text-gray-300 mb-4">Android app for manga enthusiasts with user authentication, Retrofit API for manga fetching, Room Database for offline reading, and MediaPipe for hands-free navigation via face detection. Designed with Material Design for seamless UX.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-blue-600 text-xs px-2 py-1 rounded">Android</span>
+                        <span class="bg-purple-600 text-xs px-2 py-1 rounded">Firebase</span>
+                        <span class="bg-green-600 text-xs px-2 py-1 rounded">Retrofit</span>
+                        <span class="bg-yellow-600 text-xs px-2 py-1 rounded">MediaPipe</span>
+                    </div>
+                    <a href="https://github.com/Ishuxify/MangaVerseApp" target="_blank" class="text-blue-400 hover:underline">View on GitHub</a>
+                </div>
+                <div class="project-card glass-card p-6 rounded-lg opacity-0 section-content">
+                    <img src="Assests/collegeconnect.png" alt="CollegeConnect App Screenshot" class="project-img w-full h-40 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold text-purple-400 mb-2">CollegeConnect</h3>
+                    <p class="text-gray-300 mb-4">Android app for college event management with role-based dashboards, real-time Firebase notifications, and engagement tracking. Applied psychology principles to design intuitive UI, increasing user retention by 20% during testing.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-blue-600 text-xs px-2 py-1 rounded">Android</span>
+                        <span class="bg-purple-600 text-xs px-2 py-1 rounded">Firebase</span>
+                        <span class="bg-red-600 text-xs px-2 py-1 rounded">Material Design</span>
+                    </div>
+                    <a href="https://github.com/Ishuxify/CollegeConnect" target="_blank" class="text-blue-400 hover:underline">View on GitHub</a>
+                </div>
+                <div class="project-card glass-card p-6 rounded-lg opacity-0 section-content">
+                    <img src="Assests/IGNOu stud.png" alt="IGNOU Student App Screenshot" class="project-img w-full h-40 object-cover rounded-lg mb-4">
+                    <h3 class="text-xl font-semibold text-green-400 mb-2">IGNOU Student App</h3>
+                    <p class="text-gray-300 mb-4">Web app for IGNOU students with features for notices, services, and user profiles. Built with Java, XML, and Android Studio, focusing on accessibility and clean UI/UX for student engagement.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-blue-600 text-xs px-2 py-1 rounded">Java</span>
+                        <span class="bg-orange-600 text-xs px-2 py-1 rounded">XML</span>
+                        <span class="bg-green-600 text-xs px-2 py-1 rounded">Android Studio</span>
+                    </div>
+                    <a href="https://github.com/Ishuxify/IGNOU-Student-App" target="_blank" class="text-blue-400 hover:underline">View on GitHub</a>
+                </div>
+                <div class="project-card glass-card p-6 rounded-lg opacity-0 section-content">
+                   <img src="Assests/MLaweb.png" alt="MLA Office Website Screenshot" class="project-img w-full h-40 object-cover rounded-lg mb-4">
+                         <h3 class="text-xl font-semibold text-blue-400 mb-2">MLA Office Website</h3>
+                        <p class="text-gray-300 mb-4">Web app for MLA office with appointment booking, grievance submission, and admin dashboard. Uses Firebase for real-time data, Tailwind CSS for responsive UI, and Flatpickr for date selection.</p>
+                           <div class="flex flex-wrap gap-2 mb-4">
+                           <span class="bg-blue-600 text-xs px-2 py-1 rounded">HTML</span>
+                           <span class="bg-purple-600 text-xs px-2 py-1 rounded">JavaScript</span>
+                            <span class="bg-green-600 text-xs px-2 py-1 rounded">Firebase</span>
+                           <span class="bg-yellow-600 text-xs px-2 py-1 rounded">Tailwind CSS</span>
+                          <span class="bg-red-600 text-xs px-2 py-1 rounded">Flatpickr</span>
+                        </div>
+                  <a href="https://github.com/Ishuxify/MLA-Website" target="_blank" class="text-blue-400 hover:underline">View on GitHub</a>
+                </div>
+                <div class="project-card glass-card p-6 rounded-lg opacity-0 section-content">
+                   <img src="Assests/disneyhotstar.png" alt="Disney+ Hotstar UI Clone Screenshot" class="project-img w-full h-40 object-cover rounded-lg mb-4">
+                   <h3 class="text-xl font-semibold text-blue-400 mb-2">Disney+ Hotstar UI Redesign</h3>
+                   <p class="text-gray-300 mb-4">Redesigned the landing page of Disney+ Hotstar in Figma as part of UI/UX design practice. Focused on improving visual hierarchy, card layout balance, and content categorization. Emphasized user-centric structure and engaging aesthetics.</p>
+                   <div class="flex flex-wrap gap-2 mb-4">
+                   <span class="bg-pink-600 text-xs px-2 py-1 rounded">Figma</span>
+                     <span class="bg-indigo-600 text-xs px-2 py-1 rounded">UI/UX Design</span>
+                     <span class="bg-blue-600 text-xs px-2 py-1 rounded">Color psychology</span>
+                        
+                        </div>
+                   <a href="https://www.figma.com/proto/kVLoHYhoWsFoAFQcBsKgNW/Parallax?page-id=0%3A1&node-id=1-1519&viewport=381%2C293%2C0.04&t=D4YOXEH2kQ1BiLUt-1&scaling=min-zoom&content-scaling=fixed" target="_blank" class="text-blue-400 hover:underline">View on Figma</a>
+                </div>
+
+                <div class="project-card glass-card p-6 rounded-lg opacity-0 section-content">
+                  <img src="Assests/logodesigns.png" alt="Logo Design Collection" class="project-img w-full h-40 object-cover rounded-lg mb-4">
+                   <h3 class="text-xl font-semibold text-blue-400 mb-2">Logo Design Practice Collection</h3>
+                   <p class="text-gray-300 mb-4">Created a diverse set of logo designs for branding and UI/UX design practice. Each logo is crafted to reflect brand personality, visual identity, and balance. Focused on clean typography, symbolism, and modern aesthetics using Figma.</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-pink-600 text-xs px-2 py-1 rounded">Figma</span>
+                    <span class="bg-indigo-600 text-xs px-2 py-1 rounded">Logo Design</span>
+                    <span class="bg-blue-600 text-xs px-2 py-1 rounded">Branding</span>
+                     <span class="bg-yellow-500 text-xs px-2 py-1 rounded">Visual Identity</span>
+                   </div>
+                      <a href="Assests/logodesigns.png" target="_blank" class="text-blue-400 hover:underline">View Image</a>
+                     </div>
+
+                     <div class="project-card glass-card p-6 rounded-lg opacity-0 section-content">
+                      <img src="Assests/Group 22.png" alt="Neon Music App UI Screenshot" class="project-img w-full h-40 object-cover rounded-lg mb-4">
+                      <h3 class="text-xl font-semibold text-pink-400 mb-2">Neon Music App UI</h3>
+                        <p class="text-gray-300 mb-4">
+                         A modern, dark-themed UI design of a music streaming app inspired by neon effects. Created in Figma for practice, focusing on sleek layout, interactive components, and glowing visual appeal for an engaging user experience.
+                       </p>
+                      <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-pink-600 text-xs px-2 py-1 rounded">Figma</span>
+                       <span class="bg-purple-600 text-xs px-2 py-1 rounded">UI Design</span>
+                       <span class="bg-blue-600 text-xs px-2 py-1 rounded">Neon Theme</span>
+                      <span class="bg-yellow-600 text-xs px-2 py-1 rounded">Dark Mode</span>
+                      </div>
+                     <a href="Assests/Group 22.png" target="_blank" class="text-blue-400 hover:underline">View Image</a>
+                       </div>
+
+                       <!-- View More Button # ki jgh replace krna h master file ko jisme baaki k designs de h . -->
+                      <a href="https://drive.google.com/drive/folders/1RecqyL2WLe8QbzyRChVFEXa2Kr7NPKOK" class="inline-flex items-center justify-center px-4 py-2 bg-gray-800 text-white rounded-full hover:bg-gray-700 transition">
+                     <i class="fas fa-list mr-2"></i> View More
+                       </a>
+</div>
+         </div>
+
+            <div class="dots-container"></div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-20 bg-gray-800" aria-label="Achievements section">
+    <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-16 opacity-0 section-heading">Achievements & Certifications</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="achievements-grid">
+            <div class="glass-card p-6 rounded-lg opacity-0 section-content">
+                <div class="bg-gradient-to-r from-yellow-400 to-orange-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-yellow-400 mb-2">ISO Certified Full Stack Android App Developer</h3>
+                <p class="text-gray-300 mb-2">Completed in 2025</p>
+                <p class="text-gray-400 text-sm">Recognized for end-to-end Android app development expertise, specializing in Core Java, Firebase, and API integration for user-centric applications.</p>
+            </div>
+            <div class="glass-card p-6 rounded-lg opacity-0 section-content">
+                <div class="bg-gradient-to-r from-blue-400 to-purple-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-blue-400 mb-2">AINCAT Participation 2025 – Rank 2046 (Non-Engineering)</h3>
+                <p class="text-gray-300 mb-2">By Naukri Campus<br>May 2025</p>
+                <p class="text-gray-400 text-sm">Secured a competitive rank among non-engineering participants, showcasing aptitude in problem-solving and adaptability in a national-level assessment.</p>
+            </div>
+            <div class="glass-card p-6 rounded-lg opacity-0 section-content">
+                <div class="bg-gradient-to-r from-green-400 to-blue-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-green-400 mb-2">Figma to Lottie Course</h3>
+                <p class="text-gray-300 mb-2">By LottieFiles<br>May 2025</p>
+                <p class="text-gray-400 text-sm">Mastered animation integration for mobile UI/UX using Figma and Lottie, enhancing app interactivity and user engagement with Psychology-driven design principles.</p>
+            </div>
+            <div class="glass-card p-6 rounded-lg opacity-0 section-content">
+                <div class="bg-gradient-to-r from-orange-400 to-red-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-orange-400 mb-2">Bootcamp Participation: Mastering Generative AI</h3>
+                <p class="text-gray-300 mb-2">By Yhills<br>Apr 2025</p>
+                <p class="text-gray-400 text-sm">Participated in an intensive bootcamp on Generative AI, exploring its applications in mobile app personalization and user experience enhancement.</p>
+            </div>
+            <div class="glass-card p-6 rounded-lg opacity-0 section-content">
+                <div class="bg-gradient-to-r from-red-400 to-pink-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-red-400 mb-2">Bootcamp Participation: Advanced Ethical Hacking (2 Days)</h3>
+                <p class="text-gray-300 mb-2">By Yhills<br>Feb 2025</p>
+                <p class="text-gray-400 text-sm">Gained insights into ethical hacking and cybersecurity, enhancing ability to secure Android apps against vulnerabilities and ensure user data protection.</p>
+            </div>
+            <div class="glass-card p-6 rounded-lg opacity-0 section-content">
+                <div class="bg-gradient-to-r from-purple-400 to-indigo-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-purple-400 mb-2">Business Analysis and Process Management</h3>
+                <p class="text-gray-300 mb-2">By Coursera<br>Jan 2025</p>
+                <p class="text-gray-400 text-sm">Developed skills in process optimization and business analysis, applying structured problem-solving to improve app development workflows and project efficiency.</p>
+            </div>
+            <div class="glass-card p-6 rounded-lg opacity-0 section-content">
+                <div class="bg-gradient-to-r from-teal-400 to-cyan-500 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-semibold text-teal-400 mb-2">Infosys Springboard AI and Java Certifications</h3>
+                <p class="text-gray-300 mb-2">2024 - 2025<br>By Infosys Springboard</p>
+                <p class="text-gray-400 text-sm">Completed a series of certifications including Principles of Generative AI, Introduction to AI, Introduction to Data Science, Introduction to Deep Learning, Introduction to Natural Language Processing, and Java 11 Essentials, building a strong foundation in AI and Java for innovative app features.</p>
+            </div>
+        </div>
+
+                    <div class="flex justify-center mt-8">
+    <a href="https://www.linkedin.com/in/ishu-38915b287/details/certifications/" download class="bg-purple-600 hover:bg-purple-700 px-6 py-3 rounded-full text-lg font-semibold transition-all pulse-button inline-block">
+        View Certificates
+    </a>
+</div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900" aria-label="Contact section">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 opacity-0 section-heading">Get In Touch</h2>
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12">
+                <div class="opacity-0 section-content">
+                    <h3 class="text-2xl font-semibold mb-8 text-blue-400">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="bg-blue-600 p-3 rounded-full mr-4">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-gray-300">Email</p>
+                                <p class="text-blue-400">ishu9560439430@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-green-600 p-3 rounded-full mr-4">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-gray-300">Phone</p>
+                                <p class="text-green-400">+91 8826755705</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-purple-600 p-3 rounded-full mr-4">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-gray-300">Location</p>
+                                <p class="text-purple-400">Matiala, Uttam Nagar, West Delhi</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-blue-700 p-3 rounded-full mr-4">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-gray-300">LinkedIn</p>
+                                <a href="https://linkedin.com/in/ishu-38915b287" target="_blank" class="text-blue-400 hover:text-blue-300">linkedin.com/in/ishu-38915b287</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="opacity-0 section-content">
+                    <h3 class="text-2xl font-semibold mb-8 text-purple-400">Send Message</h3>
+                    <form id="contact-form" class="space-y-6" action="https://formspree.io/f/mdkdwgpj" method="POST">
+                        <div>
+                            <label for="name" class="block text-gray-300 mb-2">Full Name</label>
+                            <input type="text" id="name" name="name" class="w-full bg-gray-800 border border-gray-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-blue-400 transition-colors" placeholder="Enter your name" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-300 mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" class="w-full bg-gray-800 border border-gray-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-blue-400 transition-colors" placeholder="Enter your email" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-300 mb-2">Message</label>
+                            <textarea id="message" name="message" rows="5" class="w-full bg-gray-800 border border-gray-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-blue-400 transition-colors resize-none" placeholder="Enter your message" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 px-6 py-3 rounded-lg text-lg font-semibold transition-all pulse-button">
+                            Send Message
+                        </button>
+                        <p class="text-sm text-gray-400 text-center">
+                            Ready to collaborate on innovative Android apps? Let's create something extraordinary!
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-8" aria-label="Footer">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-400">© 2025 Ishu. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
